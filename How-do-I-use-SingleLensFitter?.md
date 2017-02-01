@@ -1,7 +1,7 @@
 
 Lets assume that you have two ascii data files, each from a different telescope, and each consisting of 3 columns: epoch of observation, difference flux, uncertainty in difference flux. To load this into python and fit a model, you do something like:
 
-'''
+```
 import numpy as np
 import SingleLensFitter
 
@@ -21,7 +21,8 @@ fitter.initial_parameters = [0.1, 7200, 5.0]
 
 # Run the fitter
 fitter.fit()
-'''
+```
+
 
 
 
